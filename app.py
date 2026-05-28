@@ -12,7 +12,7 @@ st.write("Digita ai embaixo a conta rei:")
 expressao = st.text_input("Veja exemplo rei [EX: 12+5*4]:", "")
 
 if expressao:
-    if not re.macth(r'^[0-9.+\-*/()\s]+$', expressao):
+    if not re.match(r'^[0-9.+\-*/()\s]+$', expressao):
         st.error("Não seja burro, calculadora so usa numeros e +, -, *, /")
     else:
         try:
